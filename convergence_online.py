@@ -4,7 +4,7 @@ import math
 set_log_level(30)
 
 T = 1.75
-hspace = 35
+hspace = 35 # hspace = 10, 15, 20, 25, 30, 35
 N = 28 * hspace
 tau = T / N
 quadrature_degree = 6
