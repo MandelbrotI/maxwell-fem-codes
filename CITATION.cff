@@ -1,0 +1,10 @@
+
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+type: software
+authors:
+  - family-names: "Renner"
+    given-names: "Jan"
+title: "Code for Numerical Experiments on Convergence and Exponential Decay of Nonlinear Maxwell Equations"
+repository-code: "https://github.com/MandelbrotI/maxwell-fem-codes"
+url: "https://github.com/MandelbrotI/maxwell-fem-codes"
