@@ -7,5 +7,6 @@ authors:
 title: "Code for Numerical Experiments on Convergence and Exponential Decay of Nonlinear Maxwell Equations"
 repository-code: "https://github.com/MandelbrotI/maxwell-fem-codes"
 url: "https://github.com/MandelbrotI/maxwell-fem-codes"
-version: "1.0.0"
+version: "v1.0.0"
 date-released: 2026-11-27
+doi: "10.5281/zenodo.24588158"
